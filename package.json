@@ -1,0 +1,14 @@
+{
+  "name": "nothing-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "start": "npx tsx server.ts"
+  },
+  "dependencies": {
+    "tsx": "^4.19.0",
+    "vite": "^5.4.0"
+  }
+}
